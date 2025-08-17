@@ -1,0 +1,17 @@
+:root{--ink:#0f172a;--muted:#6b7280;--line:rgba(15,23,42,0.08);--bg:#fff;--accent:#409cff}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,system-ui}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);text-align:center;padding:12px 16px;font-weight:700;letter-spacing:.2px}
+#view{max-width:900px;margin:0 auto;padding:12px 12px 72px}
+#tabbar{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;padding:8px 10px;background:#fff;border-top:1px solid var(--line);z-index:9}
+#tabbar button{flex:1;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px}
+#tabbar button.active{background:rgba(64,156,255,.08);border-color:rgba(64,156,255,.35)}
+.section h2{margin:8px 0 12px 0}
+.card{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;margin:12px 0}
+.card .pad{padding:10px 12px}
+img.media{display:block;width:100%;height:auto}
+.actions{display:flex;gap:10px;align-items:center;padding:8px 12px;border-top:1px solid var(--line)}
+button.primary{background:#2563eb;color:#fff;border:none;border-radius:10px;padding:8px 12px}
+button.ghost{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+input[type='text'],input[type='date'],textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.small{color:var(--muted);font-size:12px}.hidden{display:none}.like{cursor:pointer}.caption{white-space:pre-wrap}
+.uploader{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}

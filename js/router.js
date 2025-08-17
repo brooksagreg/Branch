@@ -1,0 +1,1 @@
+const Router=(()=>{const r={};function a(h,f){r[h]=f}function g(h){location.hash=h}function c(){return location.hash||'#home'}function render(){(r[c()]||r['#home'])();document.querySelectorAll('#tabbar button').forEach(b=>b.classList.toggle('active',b.dataset.route===c()))}window.addEventListener('hashchange',render);return{add:a,go:g,render,current:c}})();
